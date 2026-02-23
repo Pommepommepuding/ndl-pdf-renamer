@@ -1,0 +1,34 @@
+{
+    "manifest_version": 3,
+    "name": "NDL PDF Renamer",
+    "version": "1.0",
+    "description": "NDLデジコレのPDFを「筆者『タイトル』...」形式でダウンロードします。",
+    "icons": {
+        "16": "icon16.png",
+        "48": "icon48.png",
+        "128": "icon128.png"
+    },
+    "permissions": [
+        "activeTab",
+        "downloads",
+        "storage"
+    ],
+    "action": {
+        "default_title": "NDL Renamer Active"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "https://dl.ndl.go.jp/*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "all_frames": true,
+            "run_at": "document_idle"
+        }
+    ],
+    "background": {
+        "service_worker": "background.js"
+    }
+}

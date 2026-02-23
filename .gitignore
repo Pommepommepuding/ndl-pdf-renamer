@@ -1,0 +1,8 @@
+ndl_renamer_v3.6.0/
+store_listing.md
+NDL_Renamer_Release.zip
+reorder.py
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db
